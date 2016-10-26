@@ -1,7 +1,7 @@
-name:钟永发
-1. What has I accomplished since the last Scrum?
-    文件单用户单向传输
-2. What will I do until the next Scrum?
-    单用户双向会话
-3. What obstacles are impeding my progress?
-    目标不明确
+name : 钟永发 <br>
+* 1. What have I accomplished since the last Scrum? <br>
+    - 文件单用户单向传输<br>
+* 2. What will I do until the next Scrum? <br>
+    - 单用户双向会话<br>
+* 3. What obstacles are impeding my progress? <br>
+    - 目标不明确<br>
