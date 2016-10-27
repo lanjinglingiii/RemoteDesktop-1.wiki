@@ -1,8 +1,7 @@
 name : 钟永发 <br>
 * 1. What have I accomplished since the last Scrum? <br>
-    - 会话窗口<br>
-    - 简单会话<br>
+    - 实现客户端服务端简单通信<br>
 * 2. What will I do until the next Scrum? <br>
-    - 多用户双向会话<br>
+    - 实现文件单向传输功能<br>
 * 3. What obstacles are impeding my progress? <br>
-    - 会话传输出了问题，不能同时收发<br>
+    - 任务完成不够积极<br>
